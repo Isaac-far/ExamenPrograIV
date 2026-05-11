@@ -52,7 +52,7 @@ CREATE TABLE IF NOT EXISTS tiquetes (
 ) ENGINE=InnoDB;
 
 -- ------------------------------------------------------------
--- Datos precargados: rutas (según el examen)
+-- Datos precargados:
 -- ------------------------------------------------------------
 INSERT INTO rutas (origen, destino, codigo, horario, precio) VALUES
 ('Costa Rica', 'Nicaragua',   'CR-NI',  '03:00:00',  80.00),
@@ -71,7 +71,7 @@ INSERT INTO rutas (origen, destino, codigo, horario, precio) VALUES
 
 -- ------------------------------------------------------------
 -- Datos precargados: usuarios de prueba
--- password: Test1234! (hash bcrypt)
+-- password: Test1234!
 -- ------------------------------------------------------------
 INSERT INTO usuarios (nombre, apellidos, pasaporte, nacionalidad, correo, telefono, tarjeta, ccv, fecha_vencimiento, password) VALUES
 ('Carlos',  'Rodríguez Mora',   'CR123456', 'Costarricense', 'carlos@mail.com',  '88001234', '4111111111111111', '123', '2028-06-30', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi'),
